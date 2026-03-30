@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Ubi Cilembu 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    .letter {
+      background: rgba(255,255,255,0.15);
+      padding: 20px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      line-height: 1.6;
+      font-size: 1.1em;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 25px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff1e4d;
+      transform: scale(1.05);
+    }
+
+    .heart {
+      position: fixed;
+      color: red;
+      font-size: 20px;
+      animation: float 4s linear forwards;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-600px); opacity: 0; }
+    }
+
+    iframe {
+      margin-top: 30px;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>For My Ubi Cilembu 💖</h1>
+
+    <div class="letter">
+      <p>Dear my ubi cilembu,</p>
+      <p>
+        I just want you to know how much you mean to me and how proud I am of you. 
+        I love you for all the little things, but more than that, I admire your strength; 
+        you’ve been through so much, yet you keep going, and that makes me so incredibly proud of you. 
+        I see your effort, your growth, your kindness, and the way you always try your best even when things aren’t easy.
+      </p>
+      <p>
+        Jangan nangis lagi ya, nanti hujan iri. Soalnya kamu bisa nurunin air in a prettier way.
+      </p>
+      <p>Truly, MB.</p>
+    </div>
+
+    <button onclick="createHearts()">Click me 💕</button>
+
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1vg0ZHaTvBwlNxLxyYrEvP" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+  </div>
+
+  <script>
+    function createHearts() {
+      for (let i = 0; i < 20; i++) {
+        let heart = document.createElement("div");
+        heart.innerHTML = "❤️";
+        heart.classList.add("heart");
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = Math.random() * 20 + 10 + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 4000);
+      }
+    }
+  </script>
+</body>
+</html>
